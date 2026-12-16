@@ -46,6 +46,13 @@ Past KMMC Contests
 *   Papers:
     *   [KMMC 10 Paper](https://detoasty3.github.io/KMMC/2026-2027/2026_KMMC_10.pdf)
 
+#### KMIME - December 16, 2026 to February 3, 2027
+
+*   Logistics: [AoPS Announcement Post](https://artofproblemsolving.com/community/c594864h3929909)
+*   Forum: [AoPS Discussion Forum](https://artofproblemsolving.com/community/c5177014)
+*   Papers:
+    *   [KMIME Paper](https://detoasty3.github.io/KMMC/2026-2027/2027_KMIME.pdf)
+
 2025-2026 Season
 ----------------
 
