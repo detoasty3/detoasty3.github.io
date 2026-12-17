@@ -52,7 +52,7 @@ Past KMMC Contests
 *   Forum: [AoPS Discussion Forum](https://artofproblemsolving.com/community/c5177014)
 *   Papers:
     *   [KMIME Paper](https://detoasty3.github.io/KMMC/2026-2027/2027_KMIME.pdf)
-    *   Optional Split KMIME Papers: [(Day I)](https://detoasty3.github.io/KMMC/2026-2027/2027_KMIME_Day_I.pdf) [(Day II)](https://detoasty3.github.io/KMMC/2026-2027/2027_KMIME_Day_II.pdf)
+    *   Optional Split KMIME Papers: [Day I](https://detoasty3.github.io/KMMC/2026-2027/2027_KMIME_Day_I.pdf) + [Day II](https://detoasty3.github.io/KMMC/2026-2027/2027_KMIME_Day_II.pdf)
 
 2025-2026 Season
 ----------------
