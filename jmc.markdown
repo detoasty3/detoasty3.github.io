@@ -12,7 +12,7 @@ What is the JMC?
 ================
 
 
-The JMC (July/January Mathematics Competitions) is a series of mock contests for the AMC, AIME, and ARML. Since the Math Advance website is no longer in service, I have decided to restore access to the PDFs of the papers on this website. Additionally, this page will not contain the MAT (Math Advance Tournament) contests. Sorry.
+The JMC (July/January Mathematics Competitions) was a series of mock contests for the AMC, AIME, and ARML. Since the Math Advance website is no longer in service, I have decided to restore access to the PDFs of the papers on this website. Additionally, this page will not contain the MAT (Math Advance Tournament) contests. Sorry.
 
 The MAC Problem Collection contains the problem threads for all of our mock contests and may be accessed [here](https://artofproblemsolving.com/community/c1465090).
 
@@ -24,31 +24,6 @@ The MAC Problem Collection contains the problem threads for all of our mock cont
 
 Past JMC Contests
 =================
-
-2026-2027 Season
-----------------
-
-To be announced.
-
-2025-2026 Season
-----------------
-
-There were no contests this season.
-
-2024-2025 Season
-----------------
-
-There were no contests this season.
-
-2023-2024 Season
-----------------
-
-There were no contests this season.
-
-2022-2023 Season
-----------------
-
-There were no contests this season.
 
 2021-2022 Season
 ----------------

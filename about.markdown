@@ -20,7 +20,9 @@ You can find the source code for Jekyll at GitHub:
 About Me
 =================
 
-Hello! My name is Taiki Aiba, a second-year master's student at the Georgia Institute of Technology. I am expected to graduate in May 2027 with the following: <!-- I am double majoring in Computer Science, with a specialization in Machine Learning, and Mathematics. -->
+Hello! My name is Taiki Aiba, an incoming mathematics Ph.D. candidate.
+
+I graduated from the Georgia Institute of Technology in May 2027 with the following: <!-- I am double majoring in Computer Science, with a specialization in Machine Learning, and Mathematics. -->
 
 * Master of Science in Mathematics
 * Master of Science in Computer Science, specialization in Machine Learning
@@ -32,9 +34,9 @@ I also graduated from the Georgia Institute of Technology in August 2025 with th
 * Bachelor of Science in Applied Languages and Intercultural Studies, concentration in Japanese
 * Minor in Economics
 
-Additionally, I completed internships at Amazon, Capital One, and IBM, was a TA for multivariable calculus, discrete math, and algorithms, and was the president of UMAC and an officer of JSA.
+Additionally, I worked at Capital One as a software engineer, completed software engineering internships at Amazon, Capital One, and IBM, was a TA for multivariable calculus, discrete math, and algorithms, and was the president of UMAC and an officer of JSA.
 
-My research interests lie in graph theory, combinatorics, and theoretical computer science. I am currently doing research under Dr. Ernie Croot from the School of Mathematics on 4-cycle-free induced subgraphs in grid graphs. I also participated in the Polymath Jr REU, where I studied the game of EvenQuads using affine geometry under Dr. Timothy Goldberg and Dr. Lauren Rose.
+My research interests lie in graph theory, combinatorics, and theoretical computer science. I completed research under Dr. Ernie Croot from the Georgia Tech School of Mathematics on 4-cycle-free induced subgraphs in grid graphs. I also participated in the Polymath Jr REU, where I studied the game of EvenQuads using affine geometry under Dr. Timothy Goldberg and Dr. Lauren Rose.
 
 <p style="margin-bottom: 15px;"></p>
 
