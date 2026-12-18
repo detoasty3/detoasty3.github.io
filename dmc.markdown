@@ -84,6 +84,7 @@ Past DMC Contests
 *   Forum: [AoPS Discussion Forum](https://artofproblemsolving.com/community/c5100758)
 *   Papers:
     *   [DIME I Paper](https://detoasty3.github.io/DMC/2026-2027/2027_DIME_I.pdf)
+    *   Optional Split DIME I Papers: [Day I](https://detoasty3.github.io/DMC/2026-2027/2027_DIME_I_Day_I.pdf) + [Day II](https://detoasty3.github.io/DMC/2026-2027/2027_DIME_I_Day_II.pdf)
 
 #### DIME II - September 25, 2026 to January 29, 2027
 
@@ -91,6 +92,7 @@ Past DMC Contests
 *   Forum: [AoPS Discussion Forum](https://artofproblemsolving.com/community/c5100758)
 *   Papers:
     *   [DIME II Paper](https://detoasty3.github.io/DMC/2026-2027/2027_DIME_II.pdf)
+    *   Optional Split DIME I Papers: [Day I](https://detoasty3.github.io/DMC/2026-2027/2027_DIME_II_Day_I.pdf) + [Day II](https://detoasty3.github.io/DMC/2026-2027/2027_DIME_II_Day_II.pdf)
 
 ### Additional Sample Tests
 
