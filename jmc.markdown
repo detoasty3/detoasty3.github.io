@@ -25,6 +25,31 @@ The MAC Problem Collection contains the problem threads for all of our mock cont
 Past JMC Contests
 =================
 
+2026-2027 Season
+----------------
+
+To be announced.
+
+2025-2026 Season
+----------------
+
+There were no contests this season.
+
+2024-2025 Season
+----------------
+
+There were no contests this season.
+
+2023-2024 Season
+----------------
+
+There were no contests this season.
+
+2022-2023 Season
+----------------
+
+There were no contests this season.
+
 2021-2022 Season
 ----------------
 
@@ -47,6 +72,7 @@ Past JMC Contests
 *   Logistics: [AoPS Announcement Post](https://artofproblemsolving.com/community/c594864h2746699)
 *   Papers:
     *   [JIME Paper](https://detoasty3.github.io/JMC/2021-2022/2022_JIME.pdf)
+    *   [JIME Paper (Landscape)](https://detoasty3.github.io/JMC/2021-2022/2022_JIME_Landscape.pdf)
     *   [JIME Solutions](https://detoasty3.github.io/JMC/2021-2022/2022_JIME_Solutions.pdf)
 
 2020-2021 Season
