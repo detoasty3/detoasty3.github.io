@@ -28,7 +28,7 @@ Past JMC Contests
 2026-2027 Season
 ----------------
 
-#### JIME - January 1, 2027 to February 1, 2027
+#### JIME - January 1, 2027 to January 31, 2027
 
 *   Logistics: AoPS Announcement Post
 *   Papers:
