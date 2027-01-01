@@ -44,7 +44,7 @@ Past KMMC Contests
 *   Logistics: [AoPS Announcement Post](https://artofproblemsolving.com/community/c594864h3929909)
 *   Forum: [AoPS Discussion Forum](https://artofproblemsolving.com/community/c5177014)
 *   Papers:
-    *   KMMC 8 Paper
+    *   [KMMC 8 Paper](https://detoasty3.github.io/KMMC/2026-2027/2027_KMMC_8.pdf)
 
 #### KMMC 10 - November 1, 2026 to November 15, 2026
 
