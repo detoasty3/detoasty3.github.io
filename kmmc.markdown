@@ -12,7 +12,7 @@ What is the KMMC?
 =================
 
 
-The KMMC (Karate Masters Mathematics Competitions) is a nonprofit organization, established in November 2020 and led by [DeToasty3](https://artofproblemsolving.com/communtiy/user/DeToasty3), dedicated to the Art of Problem Solving user [karate7800](https://artofproblemsolving.com/community/user/karate7800), that makes mock contests for the AMCs.
+The KMMC (Karate Masters Mathematics Competitions) was a nonprofit organization, established in November 2020 and led by [DeToasty3](https://artofproblemsolving.com/communtiy/user/DeToasty3), dedicated to the Art of Problem Solving user [karate7800](https://artofproblemsolving.com/community/user/karate7800), that made mock contests for the AMCs.
 
 <!-- *   [bobthegod78](https://artofproblemsolving.com/community/user/bobthegod78)
 *   [dc495](https://artofproblemsolving.com/community/user/dc495)
@@ -38,6 +38,13 @@ Past KMMC Contests
 
 2026-2027 Season
 ----------------
+
+#### KMMC 8 - January 8, 2027 to January 20, 2027
+
+*   Logistics: [AoPS Announcement Post](https://artofproblemsolving.com/community/c594864h3929909)
+*   Forum: [AoPS Discussion Forum](https://artofproblemsolving.com/community/c5177014)
+*   Papers:
+    *   KMMC 8 Paper
 
 #### KMMC 10 - November 1, 2026 to November 15, 2026
 
