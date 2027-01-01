@@ -34,6 +34,7 @@ Past JMC Contests
 *   Papers:
     *   [JIME Paper](https://detoasty3.github.io/JMC/2026-2027/2027_JIME.pdf)
     *   [JIME Paper (Landscape)](https://detoasty3.github.io/JMC/2026-2027/2027_JIME_Landscape.pdf)
+    *   Optional Split JIME Papers: [Day I](https://detoasty3.github.io/JMC/2026-2027/2027_JIME_Day_I.pdf) + [Day II](https://detoasty3.github.io/JMC/2026-2027/2027_JIME_Day_II.pdf)
 
 2025-2026 Season
 ----------------
