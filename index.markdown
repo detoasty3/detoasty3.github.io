@@ -26,7 +26,6 @@ Hello! I'm Taiki, an incoming mathematics Ph.D. candidate. This website contains
 * DMC - the home page for the De Mathematics Competitions
 * KMMC - the home page for the Karate Masters Mathematics Competitions (defunct)
 * KMMC 2 - the home page for the Karate Masters Mathematics Competitions 2 (defunct)
-* JMC - the home page for the July/January Mathematics Competitions (defunct)
 <!-- * DMC Archives - the AoPS collection for all past DMC competitions -->
 
 If you would like to contact me, feel free to reach out to me via email at <taikiaiba@outlook.com>. <!-- Additionally, here is my [resume](/Resume.pdf). -->
